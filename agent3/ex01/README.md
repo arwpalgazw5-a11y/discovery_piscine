@@ -1,5 +1,3 @@
-# Exercise 01: Reading the Room
-
 ## Reading the Room
 
 ### Step 2 — Without System Prompt
